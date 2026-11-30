@@ -2,9 +2,7 @@ Hi, I'm Machiko. I'm a Member of Technical Staff at
 [Liquid AI](https://www.liquid.ai/), where I work on multilingual and multimodal
 machine learning.
 
-I’m interested in how to tell when a language model’s judgment is reliable, especially when its recommendations affect someone’s opportunities. In one project, we ask models to review the same PhD application with different records attached. Does a model rate the applicant lower if it learns they were accused of misconduct, even when the record says they were cleared?
-
-More broadly, I study how training data and post-training shape model behavior. My background in Japanese–English speech recognition and machine translation also shapes how I think about AI safety. Can our evaluations catch the same failure in Japanese as in English, or in speech as well as text?
+I’m interested in how training data and post-training methods shape what foundation models learn and how well those capabilities transfer across languages and modalities. I’m also interested in how to evaluate their reliability and identify systematic biases in their outputs. My background is in Japanese–English speech recognition, machine translation, and language model evaluation.
 
 Previously, I researched Japanese and multilingual ASR at Reazon Human
 Interaction Lab, and before that machine learning for social science at the
