@@ -4,7 +4,9 @@ machine learning.
 
 I’m interested in how training data and post-training methods shape what foundation models learn and how well those capabilities transfer across languages and modalities. My background is in Japanese–English speech recognition, machine translation, and language model evaluation.
 
-I also draw on empirical social science to study how language models make judgments about people. In my work on hiring, for example, I’ve looked at how the name on a Japanese résumé can influence a model’s assessment of an applicant with the same qualifications. I’m interested in [building AI safety research capacity in Japan](https://bluedot.org/grants/career-transition).
+I draw on empirical social science to study how AI systems behave in social settings and how institutions make sense of their risks. I’ve studied gender bias in model evaluations of Japanese résumés and how groups of language models reach agreement. At AI Safety Camp, I’m a project co-lead on a study of how frontier AI labs describe state-linked uses of their models in public threat reports.
+
+Building AI safety research capacity in Japan is another part of my work. I’m a [BlueDot Impact Career Transition Grantee](https://bluedot.org/grants/career-transition) and a core member of Shiba AI Lab in Tokyo. I translate AI safety and governance research into Japanese with Babel Translation and work on outreach with AGI Hub in Japan.
 
 Previously, I researched Japanese and multilingual ASR at Reazon Human
 Interaction Lab, and before that machine learning for social science at the
