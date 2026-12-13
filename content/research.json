@@ -28,8 +28,8 @@
       "url": "https://arxiv.org/abs/2609.35885",
       "authors": ["Machiko Hirota", "Akshara Nadayanur Sathis Kanna*", "Ujwal Kumar*", "Phan Xuan Tan"],
       "venue": {
-        "en": "Social Simulation Workshop, AAAI 2027",
-        "ja": "AAAI 2027 Social Simulation ワークショップ"
+        "en": "Social Simulation Workshop @ AAAI 2027",
+        "ja": "Social Simulation Workshop @ AAAI 2027"
       },
       "links": []
     },
@@ -67,8 +67,8 @@
         "Phan Xuan Tan"
       ],
       "venue": {
-        "en": "ECML PKDD 2026 Workshop Proceedings",
-        "ja": "ECML PKDD 2026 ワークショップ論文集"
+        "en": "BIAS Workshop @ ECML PKDD 2026",
+        "ja": "BIAS Workshop @ ECML PKDD 2026"
       },
       "links": []
     }
@@ -108,8 +108,8 @@
       },
       "url": "",
       "meta": {
-        "en": "BIAS Workshop, ECML PKDD 2026",
-        "ja": "ECML PKDD 2026 BIAS ワークショップ"
+        "en": "BIAS Workshop @ ECML PKDD 2026",
+        "ja": "BIAS Workshop @ ECML PKDD 2026"
       },
       "links": [
         { "label": { "en": "Slides", "ja": "スライド" }, "url": "files/gender-bias-llm-hiring-bias-ecml-2026.pdf" }
